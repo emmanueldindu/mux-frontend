@@ -166,7 +166,9 @@ function CodeEditorWindow() {
 						<span className="text-orange-300">Mux</span>({"{"} apiKey:{" "}
 						<span className="text-emerald-400">&apos;sk_...&apos;</span> {"}"});
 						{"\n\n"}
-						<span className="text-white/30">{"// Create invisible wallet"}</span>
+						<span className="text-white/30">
+							{"// Create invisible wallet"}
+						</span>
 						{"\n"}
 						<span className="text-purple-400">const</span>{" "}
 						<span className="text-blue-300">wallet</span> ={" "}
